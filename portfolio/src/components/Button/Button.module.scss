@@ -1,10 +1,28 @@
+@use '@/styles/normalize.css' as *;
 @use '@/mixins.scss' as *;
+@use '@/styles/_variables.scss' as v;
 
 .root {
+  all: unset;
   @include flex-center;
-  background-color: aqua;
+  width: 200px;
+  height: 60px;
+  background-color: v.$color-primary;
+  transition: all 0.3s ease-in-out;
 }
 
 .label {
-  color: red;
+  color: v.$color-white;
+  @include oswald-medium;
+  transition: all 0.3s ease-in-out;
+}
+
+.root:hover {
+  box-shadow: inset 200px 0 0 0 v.$color-secondary;
+  color: v.$color-primary;
+  cursor: pointer;
+}
+
+.root:hover .label {
+  color: v.$color-primary;
 }
