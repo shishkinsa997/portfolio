@@ -5,7 +5,7 @@ export default defineConfig(({ mode }) => {
   const isDev = mode === 'development'
 
   return {
-    base: './',
+    base: '/shishkinsa997-JSFE2025Q3/',
     resolve: {
       alias: {
         '@': path.resolve(__dirname, './src')
