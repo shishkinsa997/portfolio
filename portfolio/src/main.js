@@ -5,7 +5,7 @@ import Button from './components/Button/Button.js';
 import img from './assets/img/img-1.webp'
 
 document.querySelector('#app').innerHTML = `
-  <header>
+  <header class="dark-bg">
     <div class="header">
       <a href="#">
         <img src="${logo}" alt="logo" />
@@ -21,9 +21,34 @@ document.querySelector('#app').innerHTML = `
       </nav>
     </div>
   </header>
-  ${Button('HGFHJgfgGG')}
-  ${Button('Закрыть')}
-  ${Button('Отправить')}
-  <img src="${logo}" alt="logo" />
+  <main>
+      <section class="hero dark-bg">
+        <button class="scroll">
+          <span>
+            Scroll down
+          </span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 5V19" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M19 12L12 19L5 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </section>
+      <section class="about">
+
+      </section>
+      <section class="portfolio dark-bg">
+
+      </section>
+      <section class="price">
+
+      </section>
+      <section class="faq dark-bg">
+
+      </section>
+      <section class="test">
+        ${Button('Закрыть')}
+      </section>
+  </main>
+
 `
 // setupCounter(document.querySelector('#counter'))

@@ -30,6 +30,11 @@ html {
 body {
     background-color: v.$color-white;
     font-family: 'Mulish', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: v.$color-primary;
 }
 
 #app {
@@ -44,11 +49,14 @@ a {
 }
 
 button {
+    all: unset;
     cursor: pointer;
+
 }
 
-header {
+.dark-bg {
     background-color: v.$color-primary;
+    color: v.$color-white;
 }
 
 .header {
@@ -59,3 +67,75 @@ header {
     height: 60px;
 }
 
+.menu {
+    @include oswald;
+    @include flex-center;
+    flex-wrap: nowrap;
+    color: v.$color-white;
+    gap: 40px;
+    list-style: none;
+
+    li {
+        cursor: pointer;
+        transition: background-position 0.2s ease-in-out;
+        color: transparent;
+        background: linear-gradient(90deg, v.$color-secondary 0%, v.$color-secondary 50%, v.$color-white 50%, v.$color-white 100%);
+        background-size: 200%;
+        background-position: 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+
+        &:hover {
+            background-position: 0%;
+        }
+    }
+}
+
+
+
+section {
+    @include container;
+    @include flex-center;
+    padding: 0 20px;
+    height: 60px;
+}
+
+.scroll {
+    @include flex-center;
+    flex-wrap: nowrap;
+    gap: 8px;
+
+    span {
+        transition: background-position 0.3s ease-in-out;
+        color: transparent;
+        background: linear-gradient(
+            180deg,
+            v.$color-secondary 0%,
+            v.$color-secondary 50%,
+            v.$color-white 50%,
+            v.$color-white 100%);
+        background-size: 100% 200%;
+        background-position: 0 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+    }
+
+    svg {
+        transition: stroke 0.3s ease-in-out;
+        stroke: v.$color-white;
+
+        path {
+        transition: stroke 0.3s ease-in-out;
+        stroke: inherit;
+        }
+    }
+
+    &:hover {
+        span {
+            background-position: 0 0;
+        }
+        svg {
+            stroke: v.$color-secondary;
+        }
+    }
+}
