@@ -49,7 +49,7 @@ document.querySelector('#app').innerHTML = `
                 </span>
               </div>
             </div>
-            <h1 class="profession">
+            <h1 class="h1">
               Professional photographer
             </h1>
             <p class="subtext">
@@ -80,11 +80,42 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </section>
-    <section class="about">
-
+    <section>
+      <div class="section about">
+        <div class="about-column">
+          <img src="${getImage('img-photographer-1')}" alt="">
+          <header>
+            <h2 class="h2">about me</h2>
+            <p>Hi! I’m Vera, a photographer with 5 years of experience. For
+              me, photography is more than just an image. It’s a way to
+              feel the moment, capture the atmosphere, and freeze time. I
+              work with people, stories, and emotions.</p>
+          </header>
+        </div>
+        <div class="about-column">
+          <p>I shoot all across Europe. I love natural light, genuine
+            emotions, and beautiful details. Each shot is a small piece
+            of art. My goal is to create timeless images that tell your
+            unique story.
+          </p>
+          <img src="${getImage('img-photographer-2')}" alt="">
+        </div>
+        <div class="about-column">
+          <img src="${getImage('img-photographer-3')}" alt="">
+          <p>Seeing with heart. Shooting with soul.</p>
+        </div>
+      </div>
     </section>
-    <section class="portfolio dark-bg">
-
+    <section class="dark-bg">
+      <div class="section portfolio">
+        <header>
+          <h2 class="h2">my portfolio</h2>
+          <p>
+            <span>Every shoot is a story. Here you’ll find portraits,</span>
+            <span>love stories, family sessions, and more.</span>
+          </p>
+        </header>
+      </div>
     </section>
     <section class="price">
 

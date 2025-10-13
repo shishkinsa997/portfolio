@@ -116,13 +116,14 @@ img {
 .section {
     @include container;
     @include flex-center;
-    padding: 0 20px;
+    justify-content: space-between;
+    align-items: start;
+    padding: 60px 20px;
 }
 
 .hero {
     position: relative;
     display: flex;
-    justify-content: space-between;
     align-items: stretch;
     gap: 40px;
     padding: 0;
@@ -204,7 +205,7 @@ img {
     white-space: nowrap;
 }
 
-.profession {
+.h1 {
     @include oswald-light;
     font-size: 116px;
     line-height: 132px;
@@ -295,5 +296,29 @@ img {
         margin-top: auto;
         text-align: end;
     }
+}
+
+.about {
+    gap: 40px;
+}
+
+.about-column {
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    gap: 40px;
+
+    img {
+        width: 440px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+    }
+}
+
+.h2 {
+    @include oswald-large;
+    margin: 0;
+    margin-bottom: 12px;
 }
 
