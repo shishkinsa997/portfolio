@@ -22,7 +22,13 @@ document.querySelector('#app').innerHTML = `
     </div>
   </header>
   <main>
-      <section class="hero dark-bg">
+    <section class="dark-bg">
+      <div class=" section hero">
+        <aside class="rotate">
+          <span>2025</span>
+          <div></div>
+          <span>Best Photographer by MAX</span>
+        </aside>
         <button class="scroll">
           <span>
             Scroll down
@@ -32,22 +38,25 @@ document.querySelector('#app').innerHTML = `
             <path d="M19 12L12 19L5 12" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
-      </section>
-      <section class="about">
+      </div>
+    </section>
+    <section class="about">
 
-      </section>
-      <section class="portfolio dark-bg">
+    </section>
+    <section class="portfolio dark-bg">
 
-      </section>
-      <section class="price">
+    </section>
+    <section class="price">
 
-      </section>
-      <section class="faq dark-bg">
+    </section>
+    <section class="faq dark-bg">
 
-      </section>
-      <section class="test">
+    </section>
+    <section class="test">
+      <div class="section">
         ${Button('Закрыть')}
-      </section>
+      </div>
+    </section>
   </main>
 
 `

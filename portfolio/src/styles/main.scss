@@ -19,6 +19,7 @@
 }
 
 * {
+    box-sizing: border-box;
     padding: 0;
     margin: 0;
 }
@@ -65,6 +66,7 @@ button {
     justify-content: space-between;
     padding: 0 20px;
     height: 60px;
+    gap: 20px;
 }
 
 .menu {
@@ -94,17 +96,63 @@ button {
 
 
 section {
+}
+
+.section {
     @include container;
     @include flex-center;
     padding: 0 20px;
-    height: 60px;
 }
+
+.hero {
+    position: relative;
+    padding: 0;
+    padding-left: calc(60px + 20px);
+    height: 500px;
+}
+
+.rotate {
+    @include flex-center;
+    position: absolute;
+    flex-direction: column-reverse;
+    justify-content: space-between;
+    margin: auto;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 100%;
+    color: v.$color-white;
+    padding: 20px;
+    gap: 12px;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 500;
+
+    * {
+        writing-mode: sideways-lr;
+    }
+
+    div {
+        flex-grow: 1;
+        width: 1px;
+        background-color: v.$color-white;
+    };
+
+    span {
+        white-space: nowrap;
+    }
+}
+
+.hero-content {
+    width: 100%;
+    height: 100%
+}
+
 
 .scroll {
     @include flex-center;
     flex-wrap: nowrap;
     gap: 8px;
-
     span {
         transition: background-position 0.3s ease-in-out;
         color: transparent;
@@ -139,3 +187,4 @@ section {
         }
     }
 }
+
