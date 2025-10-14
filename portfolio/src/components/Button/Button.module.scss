@@ -5,7 +5,8 @@
 .root {
   all: unset;
   @include flex-center;
-  width: 200px;
+  width: 100%;
+  max-width: 300px;
   height: 60px;
   background-color: v.$color-primary;
   transition: all 0.3s ease-in-out;
@@ -13,12 +14,12 @@
 
 .label {
   color: v.$color-white;
-  @include oswald-medium;
+  @include oswald-small;
   transition: all 0.3s ease-in-out;
 }
 
 .root:hover {
-  box-shadow: inset 200px 0 0 0 v.$color-secondary;
+  box-shadow: inset 300px 0 0 0 v.$color-secondary;
   color: v.$color-primary;
   cursor: pointer;
 }

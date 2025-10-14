@@ -12,11 +12,11 @@ document.querySelector('#app').innerHTML = `
       </a>
       <nav>
         <ul class="menu">
-          <li><a href="#">about me</a></li>
-          <li><a href="#">portfolio</a></li>
-          <li><a href="#">price</a></li>
-          <li><a href="#">faq</a></li>
-          <li><a href="#">contacts</a></li>
+          <li><a href="#about">about me</a></li>
+          <li><a href="#portfolio">portfolio</a></li>
+          <li><a href="#price">price</a></li>
+          <li><a href="#faq">faq</a></li>
+          <li><a href="#contacts">contacts</a></li>
         </ul>
       </nav>
     </div>
@@ -80,7 +80,7 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </section>
-    <section>
+    <section id="about">
       <div class="section about">
         <div class="about-column">
           <img src="${getImage('img-photographer-1')}" alt="">
@@ -106,7 +106,7 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </section>
-    <section class="dark-bg">
+    <section id="portfolio" class="dark-bg">
       <div class="section portfolio">
         <header>
           <h2 class="h2">my portfolio</h2>
@@ -115,19 +115,108 @@ document.querySelector('#app').innerHTML = `
             <span>love stories, family sessions, and more.</span>
           </p>
         </header>
+        <div class="slider">
+
+        </div>
       </div>
     </section>
-    <section class="price">
-
-    </section>
-    <section class="faq dark-bg">
-
-    </section>
-    <section class="test">
-      <div class="section">
-        ${Button('Закрыть')}
+    <section id="price">
+      <div class="section price">
+        <header>
+          <h2 class="h2">Packages & Pricing</h2>
+          <p>Choose the package that suits your story. All options are customizable to your needs.</p>
+        </header>
+        <div class="packages">
+          <article class="package">
+            <header class=package-header>
+              <h3 class="h3">mini</h3>
+              <ul class="package-list">
+                <li>Up to 1 hour of shooting</li>
+                <li>1 outfit / 1 location</li>
+                <li>20 edited photos</li>
+                <li>Online gallery</li>
+                <li>Delivery within 7 days</li>
+              </ul>
+              <span class="package-price">€150</span>
+            </header>
+            <footer class="package-footer">
+              <span><i>For short sessions and quick results</i></span>
+              ${Button('book now')}
+            </footer>
+          </article>
+          <article class="package">
+            <header class=package-header>
+              <h3 class="h3">classic</h3>
+              <ul class="package-list">
+                <li>Up to 2 hours of shooting</li>
+                <li>2 outfits / 2 locations</li>
+                <li>40+ edited photos</li>
+                <li>Online gallery</li>
+                <li>Pre-shoot consultation</li>
+                <li>Posing guidance</li>
+                <li>Delivery within 10 days</li>
+              </ul>
+              <span class="package-price">€280</span>
+            </header>
+            <footer class="package-footer">
+              <span><i>Perfect for couples, portraits, or lifestyle</i></span>
+              ${Button('book now')}
+            </footer>
+          </article>
+          <article class="package">
+            <header class=package-header>
+              <h3 class="h3">story</h3>
+              <ul class="package-list">
+                <li>Up to 4 hours of shooting</li>
+                <li>3–4 outfits and locations</li>
+                <li>80+ edited photos</li>
+                <li>Online gallery + backup link</li>
+                <li>Custom route planning</li>
+                <li>Moodboard and styling help</li>
+                <li>Includes breaks and travel time</li>
+                <li>Delivery within 14 days</li>
+              </ul>
+              <span class="package-price">€450</span>
+            </header>
+            <footer class="package-footer">
+              <span><i>For when you want to capture everything</i></span>
+              ${Button('book now')}
+            </footer>
+          </article>
+          <article class="package">
+            <header class=package-header>
+              <h3 class="h3">wedding</h3>
+              <ul class="package-list">
+                <li>Up to 8 hours of shooting</li>
+                <li>All key moments covered</li>
+                <li>250+ artistically edited photos</li>
+                <li>Custom timeline planning</li>
+                <li>Online gallery + USB drive</li>
+                <li>Delivery within 21 days</li>
+                <li>Extras: photo album, prints</li>
+                <li>Optional second-day shoot</li>
+              </ul>
+              <span class="package-price">€900</span>
+            </header>
+            <footer class="package-footer">
+              <span><i>Full-day or partial wedding coverage</i></span>
+              ${Button('book now')}
+            </footer>
+          </article>
+        </div>
       </div>
     </section>
+    <section id="faq" class="dark-bg">
+      <div class="section faq">
+        <header>
+          <h2 class="h2">Frequently Asked Questions</h2>
+          <p>Everything You Wanted to Ask (and a Bit More)</p>
+        </header>
+      </div>
+    </section>
+    <footer>
+
+    </footer>
   </main>
 
 `

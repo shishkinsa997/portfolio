@@ -82,8 +82,7 @@ img {
 
 .header {
     @include container;
-    @include flex-center;
-    justify-content: space-between;
+    @include flex-between;
     padding: 0 20px;
     height: 60px;
     gap: 20px;
@@ -115,8 +114,7 @@ img {
 
 .section {
     @include container;
-    @include flex-center;
-    justify-content: space-between;
+    @include flex-between;
     align-items: start;
     padding: 60px 20px;
 }
@@ -131,11 +129,10 @@ img {
 }
 
 .rotate {
-    @include flex-center;
+    @include flex-between;
     @include mulish-x-small;
     position: absolute;
     flex-direction: column-reverse;
-    justify-content: space-between;
     margin: auto;
     top: 0;
     left: 0;
@@ -271,8 +268,7 @@ img {
 }
 
 .hero-column-3 {
-    display: flex;
-    flex-direction: column;
+    @include flex-column;
     align-items: end;
     justify-content: space-between;
     gap: 20px;
@@ -322,3 +318,94 @@ img {
     margin-bottom: 12px;
 }
 
+.portfolio {
+    flex-direction: column;
+    gap: 40px;
+
+    p {
+        @include flex-column;
+        align-items: start;
+    }
+}
+
+.slider {
+    width: 100%;
+    height: 654px;
+    background-color: v.$color-black;
+}
+
+
+
+
+
+
+
+
+
+.price {
+    flex-direction: column;
+    gap: 40px;
+}
+
+.packages {
+    @include flex-between;
+    height: 500px;
+    gap: 40px;
+}
+
+.package {
+    @include flex-column;
+    justify-content: space-between;
+    align-items: start;
+    padding: 24px;
+    width: 320px;
+    height: inherit;
+    border: 1px solid v.$color-primary;
+    transition: border 0.3s ease-in-out;
+
+    .package-header, .package-footer {
+        @include flex-column;
+        align-items: start;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .h3 {
+        @include oswald-medium;
+        margin: 0;
+    }
+
+    ul {
+        all: unset;
+        list-style: none;
+        padding-left: 12px;
+
+        li {
+            position: relative;
+            line-height: 27.7px;
+
+                &::before {
+                    content: '';
+                    left: -12px;
+                    top: 10px;
+                    width: 6px;
+                    height: 6px;
+                    background-color: v.$color-primary;
+                    position: absolute;
+                }
+            }
+    }
+
+    .package-price {
+        @include oswald-small;
+        margin: 0;
+    }
+
+    .package-footer {
+        line-height: 20px;
+    }
+
+    &:hover {
+        border: 1px solid v.$color-secondary;
+    }
+}
