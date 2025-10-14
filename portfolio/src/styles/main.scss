@@ -409,3 +409,110 @@ img {
         border: 1px solid v.$color-secondary;
     }
 }
+
+.faq {
+    @include flex-between;
+    align-items: start;
+
+    .accordion {
+        @include flex-column;
+        align-items: start;
+        justify-content: start;
+        max-width: 680px;
+        width: 100%;
+
+        .faq-question {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            transition: all 0.3s ease-in-out;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                height: 1px;
+                background-color: v.$color-white;
+            }
+
+            &::details-content {
+                transition-behavior: allow-discrete;
+                transition: all 0.3s ease-in-out;
+            }
+
+            .faq-summary {
+                @include oswald-medium;
+                @include flex-between;
+                width: 100%;
+                height: 64px;
+                padding: auto;
+                cursor: pointer;
+
+                .faq-head {
+                    transition: background-position 0.3s ease-in-out;
+                    color: transparent;
+                    background: linear-gradient(
+                        180deg,
+                        v.$color-secondary 0%,
+                        v.$color-secondary 50%,
+                        v.$color-white 50%,
+                        v.$color-white 100%);
+                    background-size: 100% 200%;
+                    background-position: 0 100%;
+                    -webkit-background-clip: text;
+                    background-clip: text;
+                }
+
+                .faq-icon {
+                    position: relative;
+                    width: 24px;
+                    height: 24px;
+                    transition: all 0.3s ease-in-out;
+
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        width: calc(100% * 2 / 3);
+                        height: calc(100% / 12);
+                        background: v.$color-white no-repeat center / contain;
+                        border-radius: 1000px;
+                        translate: -50% -50%;
+                        transition: all 0.3s ease-in-out;
+                    }
+
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        width: calc(100% / 12);
+                        height: calc(100% * 2 / 3);
+                        background: v.$color-white no-repeat center / contain;
+                        border-radius: 2000px;
+                        translate: -50% -50%;
+                        transition: all 0.3s ease-in-out;
+                    }
+                }
+
+                &:hover {
+                    span {
+                        background-position: 0 0;
+
+                        &::after, &::before {
+                            background-color: v.$color-secondary;
+                        }
+                    }
+                }
+            }
+
+            .faq-text {
+                padding-bottom: 20px;
+            }
+        }
+    }
+}
