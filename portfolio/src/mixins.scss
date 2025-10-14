@@ -1,3 +1,5 @@
+@use 'styles/_variables.scss' as v;
+
 @mixin flex-center {
   display: flex;
   justify-content: center;
@@ -88,4 +90,19 @@
   font-size: 32px;
   font-weight: 400;
   line-height: 40px;
+}
+
+@mixin hover {
+  transition: background-position 0.3s ease-in-out;
+  color: transparent;
+  background: linear-gradient(
+      180deg,
+      v.$color-secondary 0%,
+      v.$color-secondary 50%,
+      v.$color-white 50%,
+      v.$color-white 100%);
+  background-size: 100% 200%;
+  background-position: 0 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
 }

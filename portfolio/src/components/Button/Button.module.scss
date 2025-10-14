@@ -7,6 +7,7 @@
   @include flex-center;
   width: 100%;
   max-width: 300px;
+  min-width: 200px;
   height: 60px;
   background-color: v.$color-primary;
   transition: all 0.3s ease-in-out;

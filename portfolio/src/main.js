@@ -213,7 +213,7 @@ document.querySelector('#app').innerHTML = `
           <p>Everything You Wanted to Ask (and a Bit More)</p>
         </header>
         <div class="accordion">
-          <details class="faq-question">
+          <details class="faq-question" open="true">
             <summary class="faq-summary">
               <span class="faq-head">How do I book a shoot?</span>
               <span class="faq-icon"></span>
@@ -274,8 +274,20 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </section>
-    <footer>
+    <section id="contacts">
+      <div class="section contacts">
+        <p class="contacts-head">Like my portfolio? Sign up for a shoot!</p>
+        <form class="contacts-form">
+          <input class="contacts-input type="text" name="name" placeholder="your name" autocomplete="name">
+          <input class="contacts-input" type="tel" name="tel" placeholder="your phone" autocomplete="tel" value="+1">
+          ${Button('book now')}
+        </form>
+      </div>
+    </section>
+    <footer class="dark-bg">
+      <div class="section footer">
 
+      </div>
     </footer>
   </main>
 

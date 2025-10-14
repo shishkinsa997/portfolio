@@ -220,18 +220,7 @@ img {
     gap: 8px;
     margin-bottom: 60px;
     span {
-        transition: background-position 0.3s ease-in-out;
-        color: transparent;
-        background: linear-gradient(
-            180deg,
-            v.$color-secondary 0%,
-            v.$color-secondary 50%,
-            v.$color-white 50%,
-            v.$color-white 100%);
-        background-size: 100% 200%;
-        background-position: 0 100%;
-        -webkit-background-clip: text;
-        background-clip: text;
+        @include hover
     }
 
     svg {
@@ -452,18 +441,7 @@ img {
                 cursor: pointer;
 
                 .faq-head {
-                    transition: background-position 0.3s ease-in-out;
-                    color: transparent;
-                    background: linear-gradient(
-                        180deg,
-                        v.$color-secondary 0%,
-                        v.$color-secondary 50%,
-                        v.$color-white 50%,
-                        v.$color-white 100%);
-                    background-size: 100% 200%;
-                    background-position: 0 100%;
-                    -webkit-background-clip: text;
-                    background-clip: text;
+                    @include hover;
                 }
 
                 .faq-icon {
@@ -480,7 +458,7 @@ img {
                         width: calc(100% * 2 / 3);
                         height: calc(100% / 12);
                         background: v.$color-white no-repeat center / contain;
-                        border-radius: 1000px;
+                        border-radius: 100px;
                         translate: -50% -50%;
                         transition: all 0.3s ease-in-out;
                     }
@@ -493,7 +471,7 @@ img {
                         width: calc(100% / 12);
                         height: calc(100% * 2 / 3);
                         background: v.$color-white no-repeat center / contain;
-                        border-radius: 2000px;
+                        border-radius: 100px;
                         translate: -50% -50%;
                         transition: all 0.3s ease-in-out;
                     }
@@ -513,6 +491,47 @@ img {
             .faq-text {
                 padding-bottom: 20px;
             }
+        }
+    }
+}
+
+.contacts {
+    @include flex-column;
+    padding: 40px 20px 20px;
+    gap: 20px;
+
+    .contacts-head {
+        @include oswald-medium;
+    }
+
+    .contacts-form {
+        @include flex-center;
+        align-items: stretch;
+        flex-wrap: nowrap;
+        width: 100%;
+        gap: 8px;
+
+        .contacts-input {
+            @include oswald-small;
+            flex: 1 1 380px;
+            flex-grow: 1;
+            width: 100%;
+            min-width: 0;
+            max-width: 380px;
+            height: 60px;
+            padding: 0 8px;
+            border: 1px solid v.$color-primary;
+            transition: border 0.3s ease-in-out;
+            padding-inline: 12px;
+
+
+            &:hover {
+                border: 1px solid v.$color-secondary;
+            }
+        }
+
+        button {
+            flex: 0;
         }
     }
 }
