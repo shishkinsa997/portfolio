@@ -535,3 +535,27 @@ img {
         }
     }
 }
+
+address {
+    all: unset
+}
+
+.footer {
+    justify-content: center;
+    padding: 20px;
+}
+
+.socials {
+    @include flex-center;
+    margin: auto 0;
+
+    .socials-link {
+        @include flex-center;
+        @include oswald-small;
+        padding: 20px;
+        width: 100%;
+        height: 60px;
+        white-space: nowrap;
+        border-left: 1px solid transparent;
+    }
+}

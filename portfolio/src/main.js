@@ -286,7 +286,13 @@ document.querySelector('#app').innerHTML = `
     </section>
     <footer class="dark-bg">
       <div class="section footer">
-
+        <address class="socials">
+          <a class="socials-link" href="">instagram</a>
+          <a class="socials-link" href="">telegram</a>
+          <a class="socials-link" href="">whatsapp</a>
+          <a class="socials-link" href="">europe</a>
+          <a class="socials-link" href="">+1 234 9843572</a>
+        </address>
       </div>
     </footer>
   </main>
