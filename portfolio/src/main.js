@@ -11,6 +11,10 @@ document.querySelector('#app').innerHTML = `
         <img src="${logo}" alt="logo" />
       </a>
       <nav>
+        <input id="burger-toggle" type="checkbox">
+        <label for="burger-toggle">
+          <span></span>
+        </label>
         <ul class="menu">
           <li><a href="#about">about me</a></li>
           <li><a href="#portfolio">portfolio</a></li>

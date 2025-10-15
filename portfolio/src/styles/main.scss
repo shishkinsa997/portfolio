@@ -83,9 +83,21 @@ img {
 .header {
     @include container;
     @include flex-between;
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 999;
     padding: 0 20px;
     height: 60px;
     gap: 20px;
+
+    label {
+        display: none;
+    }
+
+    #burger-toggle {
+        display: none;
+    }
 }
 
 .menu {
@@ -95,6 +107,7 @@ img {
     color: v.$color-white;
     gap: 40px;
     list-style: none;
+    transition: all;
 
     li {
         cursor: pointer;
