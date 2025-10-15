@@ -1,7 +1,7 @@
 import './styles/main.scss'
+import './styles/media.scss'
 import logo from './assets/logo.svg'
 import Button from './components/Button/Button.js';
-import img from './assets/img/img-1.webp'
 import { getImage } from './js/images.js';
 
 document.querySelector('#app').innerHTML = `

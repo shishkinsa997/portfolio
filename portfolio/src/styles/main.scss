@@ -1,6 +1,6 @@
 @use 'normalize.css' as *;
 @use '_variables.scss' as v;
-@use '@/mixins.scss' as *;
+@use '@/styles/mixins.scss' as *;
 
 @font-face {
     font-family: 'Oswald';
@@ -251,7 +251,7 @@ img {
     height: 100%;
     img {
         width: 220px;
-        height: 220px;
+        aspect-ratio: 1/1;
         object-fit: cover;
     }
 }
@@ -337,9 +337,11 @@ img {
 }
 
 .packages {
-    @include flex-between;
-    height: 500px;
+    @include flex-center;
+    min-height: 500px;
+    height: 100%;
     gap: 40px;
+    flex-wrap: wrap
 }
 
 .package {
@@ -349,6 +351,7 @@ img {
     padding: 24px;
     width: 320px;
     height: inherit;
+    min-height: inherit;
     border: 1px solid v.$color-primary;
     transition: border 0.3s ease-in-out;
 
@@ -402,6 +405,7 @@ img {
 .faq {
     @include flex-between;
     align-items: start;
+    gap: 40px;
 
     .accordion {
         @include flex-column;

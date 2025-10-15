@@ -1,0 +1,84 @@
+@use '_variables.scss' as v;
+@use '_mixins.scss' as m;
+
+@media (max-width: 1439px) and (min-width: 768px) {
+
+  .hero {
+    .h1 {
+      font-size: clamp(68px, 8vw, 116px);
+      line-height: clamp(80px, 9.5vw, 132px);
+    }
+
+    .hero-column-2 {
+      img {
+        width: clamp(120px, 15vw, 220px);
+      }
+    }
+
+
+    .hero-column-3 {
+      img {
+        width: clamp(220px, 20vw, 280px);
+      }
+    }
+  }
+
+  .about {
+    .about-column:nth-child(3) {
+      display: none;
+    }
+
+    img {
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 1150px) {
+
+  .hero {
+    gap: 20px;
+    .hero-column-2 {
+      display: none;
+    }
+  }
+
+  .price {
+    .packages {
+      gap: 20px;
+    }
+  }
+
+  .faq {
+    flex-direction: column;
+
+    .accordion {
+      max-width: 100%;
+    }
+  }
+}
+
+
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+
+    .about-column:nth-child(3) {
+      display: block;
+
+      img {
+        display: none;
+      }
+    }
+
+    img {
+      width: 100%;
+    }
+  }
+
+  .price {
+    .packages {
+      flex-wrap: wrap;
+    }
+  }
+}

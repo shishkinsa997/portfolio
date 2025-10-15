@@ -1,4 +1,4 @@
-@use 'styles/_variables.scss' as v;
+@use '_variables.scss' as v;
 
 @mixin flex-center {
   display: flex;
@@ -105,4 +105,12 @@
   background-position: 0 100%;
   -webkit-background-clip: text;
   background-clip: text;
+}
+
+@mixin media($point) {
+  $value: map-get(v.$breakpoints, $point);
+
+  @media (max-width: #{$value}) {
+    @content;
+  }
 }
