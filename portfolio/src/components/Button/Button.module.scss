@@ -6,7 +6,7 @@
   all: unset;
   @include flex-center;
   width: 100%;
-  max-width: 340px;
+  max-width: 380px;
   min-width: 200px;
   height: 60px;
   min-height: 60px;
@@ -21,7 +21,7 @@
 }
 
 .root:hover {
-  box-shadow: inset 300px 0 0 0 v.$color-secondary;
+  box-shadow: inset 380px 0 0 0 v.$color-secondary;
   color: v.$color-primary;
   cursor: pointer;
 }

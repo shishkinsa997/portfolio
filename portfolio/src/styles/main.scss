@@ -364,6 +364,7 @@ img {
     align-items: start;
     padding: 24px;
     width: 320px;
+    gap: 20px;
     height: inherit;
     min-height: inherit;
     border: 1px solid v.$color-primary;
@@ -432,8 +433,25 @@ img {
             position: relative;
             width: 100%;
             height: 100%;
+            max-height: 64px;
             margin: 0;
             transition: all 0.3s ease-in-out;
+            overflow: hidden;
+
+            &[open] {
+                max-height: 300px;
+            }
+
+            &[open] {
+                .faq-icon::after {
+                    transform: scale(0);
+                }
+            }
+
+            &::details-content {
+            // transition: block-size 0.4s ease-in-out;
+            transition-behavior: allow-discrete;
+            }
 
             &::after {
                 content: '';
@@ -445,10 +463,11 @@ img {
                 background-color: v.$color-white;
             }
 
-            &::details-content {
-                transition-behavior: allow-discrete;
-                transition: all 0.3s ease-in-out;
+            .faq-text {
+                overflow: hidden;
+                // transition: all 0.3s ease-in-out;
             }
+
 
             .faq-summary {
                 @include oswald-medium;
@@ -491,7 +510,7 @@ img {
                         background: v.$color-white no-repeat center / contain;
                         border-radius: 100px;
                         translate: -50% -50%;
-                        transition: all 0.3s ease-in-out;
+                        transition: transform 0.2s ease;
                     }
                 }
 

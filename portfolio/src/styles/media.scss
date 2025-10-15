@@ -217,8 +217,15 @@
 
   .price {
     .package {
-      width: 100%;
+      width: 80%;
+      align-items: center;
+
+      header, footer {
+        width: 85%;
+      }
     }
+
+
   }
 
   .contacts {
