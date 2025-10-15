@@ -111,8 +111,8 @@ document.querySelector('#app').innerHTML = `
         <header>
           <h2 class="h2">my portfolio</h2>
           <p>
-            <span>Every shoot is a story. Here you’ll find portraits,</span>
-            <span>love stories, family sessions, and more.</span>
+            Every shoot is a story. Here you’ll find portraits,
+            love stories, family sessions, and more.
           </p>
         </header>
         <div class="slider">

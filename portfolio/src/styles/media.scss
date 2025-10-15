@@ -1,6 +1,27 @@
 @use '_variables.scss' as v;
 @use '_mixins.scss' as m;
 
+@media (max-width: 1439px) {
+
+  .about {
+    .about-column:nth-child(3) {
+      display: none;
+    }
+
+    img {
+      width: 100%;
+    }
+  }
+
+  .price {
+    .package {
+      min-width: 0px;
+      width: calc(50% - 44px);
+    }
+  }
+
+}
+
 @media (max-width: 1439px) and (min-width: 768px) {
 
   .hero {
@@ -20,16 +41,6 @@
       img {
         width: clamp(220px, 20vw, 280px);
       }
-    }
-  }
-
-  .about {
-    .about-column:nth-child(3) {
-      display: none;
-    }
-
-    img {
-      width: 100%;
     }
   }
 }
@@ -60,6 +71,21 @@
 
 
 @media (max-width: 768px) {
+
+  .header {
+    nav {
+      display: none;
+    }
+  }
+
+  .hero {
+
+    .h1 {
+      font-size: 68px;
+      line-height: 80px;
+    }
+  }
+
   .about {
     flex-direction: column;
 
@@ -76,9 +102,109 @@
     }
   }
 
-  .price {
-    .packages {
-      flex-wrap: wrap;
+  .hero {
+
+    .hero-column-3 {
+      img {
+        width: 220px;
+      }
     }
   }
+}
+
+@media (max-width: 767px) and (min-width: 380px) {
+
+  .hero {
+    padding: 0 20px;
+
+    .h1 {
+      font-size: clamp(56px, 9vw, 68px);
+      line-height: clamp(64px, 10.5vw, 80px);
+    }
+  }
+
+  .rotate {
+      display: none;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+  .hero {
+    flex-direction: column;
+    padding: 0 20px;
+
+    .rotate {
+      display: none;
+    }
+
+    .hero-text-wrapper {
+      margin: 0;
+      margin-top: 60px;
+    }
+
+    .scroll {
+      display: none;
+    }
+
+    .hero-column-1 {
+      padding: 0;
+    }
+
+    .hero-column-3 {
+      padding-top: 0;
+
+      img {
+        width: 64%;
+      }
+    }
+  }
+
+  .price {
+    .package {
+      width: 100%;
+    }
+  }
+
+  .contacts {
+    .contacts-form {
+      flex-direction: column;
+      align-items: center;
+
+      .contacts-input {
+        flex: none;
+      }
+    }
+  }
+
+
+  .socials {
+    flex-direction: column;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .hero {
+
+    .h1 {
+      font-size: 56px;
+      line-height: 64px;
+    }
+
+    .hero-column-3 {
+      img {
+        width: 220px;
+      }
+    }
+  }
+
+  .price {
+    .package {
+      width: 320px;
+    }
+  }
+
 }

@@ -260,7 +260,7 @@ img {
     @include flex-column;
     align-items: end;
     justify-content: space-between;
-    gap: 20px;
+    gap: 30px;
     padding: 60px 0;
 
     img {
@@ -314,6 +314,7 @@ img {
     p {
         @include flex-column;
         align-items: start;
+        max-width: 360px;
     }
 }
 
