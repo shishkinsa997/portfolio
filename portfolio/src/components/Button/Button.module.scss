@@ -20,12 +20,28 @@
   transition: all 0.3s ease-in-out;
 }
 
-.root:hover {
+@media (hover: hover) {
+  .root:hover {
+    box-shadow: inset 380px 0 0 0 v.$color-secondary;
+    color: v.$color-primary;
+    cursor: pointer;
+  }
+
+  .root:hover .label {
+    color: v.$color-primary;
+  }
+}
+
+.root:active {
   box-shadow: inset 380px 0 0 0 v.$color-secondary;
   color: v.$color-primary;
   cursor: pointer;
 }
 
-.root:hover .label {
+.root:active .label {
   color: v.$color-primary;
 }
+
+
+
+

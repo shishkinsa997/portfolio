@@ -412,9 +412,16 @@ img {
         line-height: 20px;
     }
 
-    &:hover {
+    @media (hover: hover) {
+        &:hover {
+            border: 1px solid v.$color-secondary;
+        }
+    }
+
+    &:active {
         border: 1px solid v.$color-secondary;
     }
+
 }
 
 .faq {
@@ -496,7 +503,19 @@ img {
                     }
                 }
 
-                &:hover {
+                @media (hover: hover) {
+                    &:hover {
+                        span {
+                            background-position: 0 0;
+
+                            &::after, &::before {
+                                background-color: v.$color-secondary;
+                            }
+                        }
+                    }
+                }
+
+                &:active {
                     span {
                         background-position: 0 0;
 
