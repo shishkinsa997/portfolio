@@ -121,15 +121,18 @@
       z-index: -1;
       flex-direction: column;
       text-align: center;
-      left: -100vw;
-      right: 100vw;
+      bottom: 100vh;
+      top: -100vh;
+      left: 0;
+      right: 0;
+      transition: all 0.3s ease-in-out, left 0.3s ease-in-out, right 0.3s ease-in-out;
 
     }
 
     #burger-toggle:checked ~ .menu {
       overflow: hidden;
-      left: 0;
-      right: 0;
+      bottom: 0;
+      top: 0;
     }
   }
 
