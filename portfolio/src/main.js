@@ -6,6 +6,7 @@ import { getImage } from './js/images.js';
 import { setupAccordion } from  './js/accordion.js';
 import { scrollDown } from  './js/scroll.js';
 import { burgerMenu } from  './js/burger.js';
+import { setupPackagesHover } from  './js/packages_hover';
 
 document.querySelector('#app').innerHTML = `
   <header class="dark-bg">
@@ -306,5 +307,6 @@ document.querySelector('#app').innerHTML = `
 
 `
 setupAccordion();
+setupPackagesHover();
 scrollDown();
 burgerMenu();
