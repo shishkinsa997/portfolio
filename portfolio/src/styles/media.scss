@@ -231,12 +231,12 @@
 
   }
 
-  .contacts {
-    .contacts-form {
+  .form-container {
+    .form-content {
       flex-direction: column;
       align-items: center;
 
-      .contacts-input {
+      .form-input {
         flex: none;
       }
     }

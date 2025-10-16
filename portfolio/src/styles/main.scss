@@ -529,23 +529,24 @@ img {
     }
 }
 
-.contacts {
+.form-container {
     @include flex-column;
     padding: 40px 20px 20px;
     gap: 20px;
 
-    .contacts-head {
+    .form-head {
         @include oswald-medium;
+        text-align: center
     }
 
-    .contacts-form {
+    .form-content {
         @include flex-center;
         align-items: stretch;
         flex-wrap: nowrap;
         width: 100%;
         gap: 8px;
 
-        .contacts-input {
+        .form-input {
             @include oswald-small;
             flex: 1 1 380px;
             flex-grow: 1;
@@ -591,5 +592,75 @@ address {
         height: 60px;
         white-space: nowrap;
         border-left: 1px solid transparent;
+    }
+}
+
+.overlay {
+    display: flex;
+    position: fixed;
+    left: -200%;
+    top: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    font-size: 18px;
+    background-color: #DBDBDB80;
+    transition: left ease-in-out 0.5s;
+
+    .overlay-close {
+        position: absolute;
+        top: 0px;
+        right: 0px;
+        width: 60px;
+        height: 60px;
+        cursor: pointer;
+
+        &::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 24px;
+            height: 2px;
+            background: v.$color-primary no-repeat center / contain;
+            border-radius: 100px;
+            translate: -50% -50%;
+            transform: rotate(45deg);
+            transition: all 0.2s ease-in-out;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 24px;
+            height: 2px;
+            background: v.$color-primary no-repeat center / contain;
+            border-radius: 100px;
+            translate: -50% -50%;
+            transform: rotate(-45deg);
+            transition: all 0.2s ease-in-out;
+        }
+    }
+
+    .form-container {
+        position: relative;
+        max-width: 500px;
+        width: 100%;
+        background-color: v.$color-white;
+        padding: 60px 20px;
+        margin: 20px;
+    }
+
+    .form-content {
+        flex-direction: column;
+        align-items: center;
+
+        .form-input {
+            flex: none;
+        }
     }
 }

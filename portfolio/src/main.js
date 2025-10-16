@@ -4,9 +4,10 @@ import logo from './assets/logo.svg'
 import Button from './components/Button/Button.js';
 import { getImage } from './js/images.js';
 import { setupAccordion } from  './js/accordion.js';
+import { setupPackagesHover } from  './js/packages_hover';
+import { setupForm } from  './js/form';
 import { scrollDown } from  './js/scroll.js';
 import { burgerMenu } from  './js/burger.js';
-import { setupPackagesHover } from  './js/packages_hover';
 
 document.querySelector('#app').innerHTML = `
   <header class="dark-bg">
@@ -282,17 +283,28 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </section>
-    <section id="contacts">
-      <div class="section contacts">
-        <p class="contacts-head">Like my portfolio? Sign up for a shoot!</p>
-        <form class="contacts-form">
-          <input class="contacts-input type="text" name="name" placeholder="your name" autocomplete="name">
-          <input class="contacts-input" type="tel" name="tel" placeholder="your phone" autocomplete="tel" value="+1">
-          ${Button('book now')}
+    <section id="form">
+      <div class="section form-container">
+        <p class="form-head">Like my portfolio? Sign up for a shoot!</p>
+        <form class="form-content">
+          <input class="form-input type="text" name="name" placeholder="your name" autocomplete="name">
+          <input class="form-input" type="tel" name="tel" placeholder="your phone" autocomplete="tel" value="+1">
+          ${Button('book now', 'submit-btn')}
         </form>
       </div>
+      <div id="overlay" class="overlay form-wrapper">
+        <div class="form-container">
+          <span id="overlay-close" class="overlay-close"></span>
+          <p class="form-head">Like my portfolio? Sign up for a shoot!</p>
+          <form class="form-content">
+            <input class="form-input type="text" name="name" placeholder="your name" autocomplete="name">
+            <input class="form-input" type="tel" name="tel" placeholder="your phone" autocomplete="tel" value="+1">
+            ${Button('book now', 'submit-btn')}
+          </form>
+        </div>
+      </div>
     </section>
-    <footer class="dark-bg">
+    <footer class="dark-bg" id="contacts">
       <div class="section footer">
         <address class="socials">
           <a class="socials-link" href="">instagram</a>
@@ -308,5 +320,6 @@ document.querySelector('#app').innerHTML = `
 `
 setupAccordion();
 setupPackagesHover();
+setupForm();
 scrollDown();
 burgerMenu();

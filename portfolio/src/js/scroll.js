@@ -3,6 +3,6 @@ export function scrollDown() {
     const about = document.getElementById('about');
 
     scrollButton.addEventListener('click', () => {
-        about.scrollIntoView({ behavior: 'smooth' });
+        about?.scrollIntoView({ behavior: 'smooth' });
     });
 }
