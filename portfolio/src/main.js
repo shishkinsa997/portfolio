@@ -4,6 +4,7 @@ import logo from './assets/logo.svg'
 import Button from './components/Button/Button.js';
 import { getImage } from './js/images.js';
 import { setupAccordion } from  './js/accordion.js';
+import { scrollDown } from  './js/scroll.js';
 
 document.querySelector('#app').innerHTML = `
   <header class="dark-bg">
@@ -304,3 +305,4 @@ document.querySelector('#app').innerHTML = `
 
 `
 setupAccordion();
+scrollDown();
