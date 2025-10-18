@@ -377,11 +377,11 @@ document.querySelector('#app').innerHTML = `
     <footer class="dark-bg" id="contacts">
       <div class="section footer">
         <address class="socials">
-          <a class="socials-link" href="">instagram</a>
-          <a class="socials-link" href="">telegram</a>
-          <a class="socials-link" href="">whatsapp</a>
-          <a class="socials-link" href="">europe</a>
-          <a class="socials-link" href="">+1 234 9843572</a>
+          <a class="socials-link" href=""><span>instagram</span></a>
+          <a class="socials-link" href=""><span>telegram</span></a>
+          <a class="socials-link" href=""><span>whatsapp</span></a>
+          <a class="socials-link" href=""><span>europe</span></a>
+          <a class="socials-link" href=""><span>+1 234 9843572</span></a>
         </address>
       </div>
     </footer>

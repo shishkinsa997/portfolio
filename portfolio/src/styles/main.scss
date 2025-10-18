@@ -93,6 +93,7 @@ img {
 
     label {
         display: none;
+        cursor: pointer;
     }
 
     #burger-toggle {
@@ -110,18 +111,7 @@ img {
     transition: all;
 
     li {
-        cursor: pointer;
-        transition: background-position 0.2s ease-in-out;
-        color: transparent;
-        background: linear-gradient(90deg, v.$color-secondary 0%, v.$color-secondary 50%, v.$color-white 50%, v.$color-white 100%);
-        background-size: 200%;
-        background-position: 100%;
-        -webkit-background-clip: text;
-        background-clip: text;
-
-        &:hover {
-            background-position: 0%;
-        }
+        @include hover;
     }
 }
 
@@ -245,12 +235,13 @@ img {
         transition: stroke 0.3s ease-in-out;
         stroke: inherit;
         }
+    &:hover {
+        stroke: v.$color-secondary;
+    }
+
     }
 
     &:hover {
-        span {
-            background-position: 0 0;
-        }
         svg {
             stroke: v.$color-secondary;
         }
@@ -694,6 +685,10 @@ address {
         height: 60px;
         white-space: nowrap;
         border-left: 1px solid transparent;
+
+        span {
+            @include hover;
+        }
     }
 }
 

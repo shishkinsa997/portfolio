@@ -3,11 +3,15 @@ document.addEventListener('DOMContentLoaded', function () {
     const slides = document.querySelector('.slides');
     const nextBtn = document.querySelector('.slider-hover-right');
     const prevBtn = document.querySelector('.slider-hover-left');
-    const rect = slides.getBoundingClientRect();
     const slidesWidth = slides.scrollWidth;
     const wrapperWidth = slides.parentElement.offsetWidth;
     const centerSlides = ( - slidesWidth + wrapperWidth) / 2;
-
+    // const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+    function isTouchDevice() {
+        return 'ontouchstart' in window ||
+            navigator.maxTouchPoints > 0 ||
+            navigator.msMaxTouchPoints > 0;
+    }
     let translateX = centerSlides -20;
     let moveSpeed = 3;
     let moving = false;
@@ -31,24 +35,49 @@ document.addEventListener('DOMContentLoaded', function () {
         // console.log(window.innerWidth);
         updateSlider();
         requestAnimationFrame(animate);
-
     }
 
-    prevBtn.addEventListener('mouseenter', () => {
+    const desk = () => {
+        console.log('desk');
+    }
+
+    const mob = () => {
+        console.log('mob');
+    }
+
+
+    const toLeft = () => {
         if (translateX > 0) return
         direction = 1;
         moving = true;
         animate();
-    });
+    };
 
-    nextBtn.addEventListener('mouseenter', () => {
+    const toRight = () => {
         if (translateX < -5000) return
         direction = -1;
         moving = true;
         animate();
-    });
 
-    prevBtn.addEventListener('mouseleave', () => moving = false);
-    nextBtn.addEventListener('mouseleave', () => moving = false);
-    });
+    };
+
+    const stopMove = () => moving = false;
+
+    if (isTouchDevice) {
+        prevBtn.addEventListener('touchstart', toLeft);
+        nextBtn.addEventListener('touchstart', toRight);
+
+        prevBtn.addEventListener('touchend', stopMove);
+        prevBtn.addEventListener('touchcancel', stopMove);
+        nextBtn.addEventListener('touchend', stopMove);
+        nextBtn.addEventListener('touchcancel', stopMove);
+    }
+    if (!isTouchDevice) {
+        prevBtn.addEventListener('mouseenter', toLeft);
+        nextBtn.addEventListener('mouseenter', toRight);
+
+        prevBtn.addEventListener('mouseleave', stopMove);
+        nextBtn.addEventListener('mouseleave', stopMove);
+    }
+});
 }

@@ -105,6 +105,11 @@
   background-position: 0 100%;
   -webkit-background-clip: text;
   background-clip: text;
+  cursor: pointer;
+
+  &:hover {
+    background-position: 0 0;
+  }
 }
 
 @mixin media($point) {
