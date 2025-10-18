@@ -116,7 +116,7 @@ document.querySelector('#app').innerHTML = `
       </div>
     </section>
     <section id="portfolio" class="dark-bg">
-      <div class="section portfolio">
+      <div class="portfolio">
         <header>
           <h2 class="h2">my portfolio</h2>
           <p>
@@ -124,8 +124,77 @@ document.querySelector('#app').innerHTML = `
             love stories, family sessions, and more.
           </p>
         </header>
+      </div>
+      <div class="slider-container">
         <div class="slider">
-
+          <div class="slider-hover slider-hover-left"></div>
+          <div class="slider-wrapper">
+            <div class="slides">
+              <div class="slide l">
+                <img src="${getImage('img-15')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-4')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-6')}" alt="">
+              </div>
+              <div class="slide s">
+                <img src="${getImage('img-13')}" alt="">
+              </div>
+              <!-- start -->
+              <div class="slide l">
+                <img src="${getImage('img-14')}" alt="">
+              </div>
+              <div class="slide s">
+                <img src="${getImage('img-21')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-22')}" alt="">
+              </div>
+              <div class="slide l">
+                <img src="${getImage('img-20')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-17')}" alt="">
+              </div>
+              <div class="slide s">
+                <img src="${getImage('img-1')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-2')}" alt="">
+              </div>
+              <div class="slide l">
+                <img src="${getImage('img-5')}" alt="">
+              </div>
+              <div class="slide s">
+                <img src="${getImage('img-7')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-8')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-9')}" alt="">
+              </div>
+              <div class="slide l">
+                <img src="${getImage('img-12')}" alt="">
+              </div>
+              <!-- end -->
+              <div class="slide s">
+                <img src="${getImage('img-3')}" alt="">
+              </div>
+              <div class="slide l">
+                <img src="${getImage('img-16')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-18')}" alt="">
+              </div>
+              <div class="slide m">
+                <img src="${getImage('img-19')}" alt="">
+              </div>
+            </div>
+          </div>
+          <div class="slider-hover slider-hover-right"></div>
         </div>
       </div>
     </section>
