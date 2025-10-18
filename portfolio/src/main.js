@@ -5,6 +5,7 @@ import Button from './components/Button/Button.js';
 import { getImage } from './js/images.js';
 import { setupAccordion } from  './js/accordion.js';
 import { setupPackagesHover } from  './js/packages_hover';
+import { setupSlider } from  './js/slider';
 import { setupForm } from  './js/form';
 import { scrollDown } from  './js/scroll.js';
 import { burgerMenu } from  './js/burger.js';
@@ -389,6 +390,7 @@ document.querySelector('#app').innerHTML = `
 `
 setupAccordion();
 setupPackagesHover();
+setupSlider();
 setupForm();
 scrollDown();
 burgerMenu();
