@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite'
+import { imagetools } from 'vite-imagetools'
 import path from 'path'
 
 export default defineConfig(({ mode }) => {
@@ -36,5 +37,7 @@ export default defineConfig(({ mode }) => {
       port: 8080,
       open: true,
     },
+
+    plugins: [imagetools()],
   }
 })

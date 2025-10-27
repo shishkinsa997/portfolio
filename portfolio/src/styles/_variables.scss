@@ -3,3 +3,14 @@ $color-black: #000;
 $color-white: #fff;
 $color-secondary: #FF3C3C;
 
+$mobile: 380px;
+$tablet: 768px;
+$laptop: 1024px;
+$desktop: 1440px;
+
+$breakpoints: (
+  mobile: 380px,
+  tablet: 768px,
+  laptop: 1024px,
+  desktop: 1440px,
+);
